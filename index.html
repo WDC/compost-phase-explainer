@@ -104,6 +104,49 @@ td strong{color:var(--ink);font-weight:600}.r{text-align:right}
 .ev button{display:grid;grid-template-columns:126px minmax(0,1fr);gap:12px;width:100%;text-align:left;border:0;border-radius:0;background:none;padding:11px 4px;min-height:44px;font-weight:400}.ev button:hover{background:light-dark(#0000000b,#ffffff0e)}
 .ev span{color:var(--muted)}
 .hatch{background:repeating-linear-gradient(135deg,var(--dry) 0 2px,transparent 2px 5px),var(--dry-soft)}
+/* the 72-hour block: three rows of 24, one square an hour */
+.c72{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px}.c72 i{aspect-ratio:1;border-radius:2px;background:var(--surface-3)}
+.c72 .h{background:var(--optimal)}.c72 .x{background:repeating-linear-gradient(135deg,var(--dry) 0 2px,transparent 2px 5px),var(--dry-soft)}.c72 .s{background:var(--faint)}
+.hero .c72{gap:4px}.hero .c72 i{background:#ffffff1f}.hero .c72 .h{background:#ff9a5c}.hero .c72 .x{background:repeating-linear-gradient(135deg,#ffd9c7 0 2px,transparent 2px 5px),#ad2d00}
+.hold{max-width:520px;margin:14px auto 26px}.hold p{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:#d5dbe3;margin:0 0 8px;max-width:none}.hold b{color:#f2f2f2;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.cta button,.cta a{font:600 16px/1.3 var(--sans);min-height:46px;padding:12px 18px;border-radius:6px;cursor:pointer;text-decoration:none;border:1px solid #99bab9}
+.cta button{background:#99bab9;color:#17263f;min-width:172px}.cta a{color:#f2f2f2}.cta button:hover{background:#b3cfce}.cta a:hover{background:#ffffff14}
+nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -3px var(--accent)}
+/* strips, one block per run of like hours */
+.strip{display:flex;gap:1px;height:12px;border-radius:3px;overflow:hidden}.strip i{min-width:2px}
+.k-ok{background:var(--optimal)}.k-warm{background:var(--surface-3)}.k-risk{background:repeating-linear-gradient(135deg,var(--dry) 0 2px,transparent 2px 5px),var(--dry-soft)}.k-lost{background:var(--dry)}.k-cold{background:var(--low)}.k-none{box-shadow:inset 0 0 0 1px var(--control)}.lane .k-warm{box-shadow:inset 0 0 0 1px var(--control)}.k-late{background:var(--accent)}
+.piles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.piles button{font:400 15px/1.4 var(--sans);text-align:left;color:var(--muted);background:var(--surface);border:1px solid var(--line-strong);border-radius:8px;padding:14px;cursor:pointer;display:flex;flex-direction:column;gap:9px}
+.piles button:hover{background:var(--surface-2)}.piles b{font-size:17px;font-weight:600;color:var(--ink)}.piles .strip{width:100%}.piles button:last-child{grid-column:span 2}
+.piles [aria-checked=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);background:var(--accent-soft)}
+.own{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 22px;margin-top:16px}.own[hidden]{display:none}
+.f label{display:flex;justify-content:space-between;gap:8px;font-size:15px;color:var(--muted)}.f output{color:var(--ink);font-weight:600;white-space:nowrap}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--accent)}
+.f label.ck,.ck{display:inline-flex;justify-content:flex-start;align-items:center;gap:8px;min-height:44px;font-size:15px;color:var(--muted);cursor:pointer}.ck input{width:20px;height:20px;margin:0;accent-color:var(--accent)}
+/* judge one hour */
+.judge{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px}
+.scale{position:relative;height:74px;margin:30px 0 14px}.scale .t{position:absolute;inset:26px 0 auto;height:14px;border-radius:9px;background:linear-gradient(90deg,var(--surface-3) 0 var(--pl),var(--optimal-soft) var(--pl));border:1px solid var(--line-strong)}
+.scale .p{position:absolute;top:14px;height:38px;width:2px;background:var(--ink);left:var(--pl)}.scale .p::after{content:'131 °F passes';position:absolute;top:-22px;left:0;transform:translateX(-50%);white-space:nowrap;font-size:14px;color:var(--ink);font-weight:500}
+.dot{position:absolute;top:33px;width:20px;height:20px;border-radius:50%;transform:translate(-50%,-50%);border:3px solid var(--surface);transition:left .15s}.dot.av{width:28px;height:28px;background:var(--ink)}
+.dot[hidden]{display:none}.verd{display:flex;flex-direction:column;gap:12px}.verd .chip{align-self:flex-start;font-size:15px;padding:4px 12px}
+.pre{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.pre button{font:500 15px/1.35 var(--sans);color:var(--ink);text-align:left;background:var(--surface);border:1px solid var(--line-strong);border-radius:6px;padding:11px 14px;min-height:44px;cursor:pointer}.pre button:hover{background:var(--surface-2)}.pre span{display:block;font-weight:400;font-size:14px;color:var(--muted)}
+/* outcomes */
+.out h3{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:14px}.out dl{display:grid;grid-template-columns:132px minmax(0,1fr);gap:8px 14px;margin:16px 0 0;font-size:15px;line-height:1.45}.out dt{color:var(--muted)}.out dd{margin:0}
+/* before and now */
+.ba{display:grid;gap:12px;margin-top:14px}.ba>div{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px;color:var(--muted)}.ba b{color:var(--ink);font-weight:600;font-size:20px;min-width:58px;text-align:right}.ba>div:first-child b{color:var(--muted);font-weight:400}
+.bar1{height:18px;border-radius:4px;background:var(--surface-3);overflow:hidden}.bar1 i{display:block;height:100%;background:var(--accent)}.ba>div:first-child .bar1 i{background:var(--faint)}.ba .strip{height:18px}
+.g3 .card>p{margin-top:12px}
+/* state map and calendar */
+.map{min-width:780px;width:100%;display:block;font-family:var(--sans)}
+.cal{display:grid;grid-template-columns:84px minmax(0,1fr);gap:10px 12px;align-items:center;font-size:15px}.lane{position:relative;height:30px;background:var(--surface-2);border-radius:4px}
+.lane i{position:absolute;top:0;bottom:0}.lane i:first-child{border-radius:4px 0 0 4px}.lane .d12{width:3px;background:var(--ink);top:-5px;bottom:-5px}.k-wait{background:var(--optimal-soft);border:1px solid var(--optimal);border-left:0}
+.axis{position:relative;height:22px;font-size:14px;color:var(--muted)}.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+/* quiz */
+.quiz{display:grid;gap:14px;list-style:none;margin:0;padding:0}.quiz h3{font-size:18px}.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.opts button{font:500 15px/1.3 var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:6px;padding:10px 14px;min-height:44px;cursor:pointer}.opts button:hover{background:var(--surface-2)}
+.opts .right{background:var(--optimal-soft);border-color:var(--optimal);color:var(--optimal)}.opts .wrong{background:var(--dry-soft);border-color:var(--dry);color:var(--dry)}.quiz .a{margin-top:12px;font-size:16px}.quiz .a:empty{display:none}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.c72 i{transition:background-color .2s}}
 /* life */
 .life{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;list-style:none;margin:0;padding:0}
 .life li{padding:18px 18px 0 0;border-top:3px solid var(--line-strong);position:relative}
@@ -122,13 +165,13 @@ td strong{color:var(--ink);font-weight:600}.r{text-align:right}
 details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;font-weight:600;font-size:18px;padding:14px 0;min-height:44px}details>div{padding:0 0 18px;color:var(--muted)}
 footer{border-top:1px solid var(--line);padding-block:28px 44px;font-size:15px;color:var(--muted)}
-@media(max-width:940px){.sim{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:minmax(0,1fr)}.hg{grid-template-columns:minmax(0,1fr);gap:0}.htxt{padding-bottom:12px}.pile{max-width:600px;margin-inline:auto}.why{min-height:0}
+@media(max-width:940px){.piles,.own{grid-template-columns:repeat(2,minmax(0,1fr))}.judge{grid-template-columns:minmax(0,1fr)}.sim{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:minmax(0,1fr)}.hg{grid-template-columns:minmax(0,1fr);gap:0}.htxt{padding-bottom:12px}.pile{max-width:600px;margin-inline:auto}.why{min-height:0}
 .life{grid-template-columns:minmax(0,1fr)}.life li{border-top:0;border-left:3px solid var(--line-strong);padding:0 0 22px 22px}.life li.done{border-left-color:var(--accent)}.life li::before{left:-9px;top:3px}.life li:last-child{border-left-color:transparent}}
 @media(max-width:700px){#days td,#days th{padding-inline:10px}.g2 .card thead th{padding-inline:10px}.g2,.steps{grid-template-columns:minmax(0,1fr)}.steps li+li{border-left:0;border-top:1px solid var(--line)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){padding-left:0;border-left:0}.facts div:nth-child(n+3){border-top:1px solid #ffffff2e}
 .flow{grid-template-columns:minmax(0,1fr);gap:14px}.arr{display:none}.card{padding:15px}.ev button{grid-template-columns:minmax(0,1fr);gap:0}
 .stack thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.stack tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}.stack tr:last-child{border:0}.stack td,.stack th{display:block;border:0;padding:2px 0}.stack td[data-l]::before{content:attr(data-l) ': ';color:var(--faint)}
-#chart{height:350px}}
-@media print{nav,.pick,.scrub{display:none}.hero{background:none;color:#171717}.hero .lede,.facts span{color:#444}section{break-inside:auto;padding-block:20px}.card,.tw{break-inside:avoid}}
+#chart{height:350px}.piles{grid-template-columns:repeat(2,minmax(0,1fr))}.own,.judge{grid-template-columns:minmax(0,1fr)}.pre{grid-template-columns:repeat(2,minmax(0,1fr))}.out dl{grid-template-columns:minmax(0,1fr);gap:0}.out dd{margin-bottom:8px}.c72{gap:2px}.cal{grid-template-columns:62px minmax(0,1fr)}#h18,#h36{font-size:30px}.pile text:not([id]){font-size:22px}#hav{font-size:37px}#hsay{font-size:22px}#hwhen{font-size:19px}}
+@media print{nav,.pick,.scrub,.cta,.own,.pre{display:none}.hero{background:none;color:#171717}.hero .lede,.facts span{color:#444}section{break-inside:auto;padding-block:20px}.card,.tw{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -138,49 +181,74 @@ footer{border-top:1px solid var(--line);padding-block:28px 44px;font-size:15px;c
 <div class="hg"><div class="htxt">
 <h1>A pile earns its compost phase one hot hour at a time</h1>
 <p class="lede">Nobody marks a phase complete in Meridian. Probes in the pile report its temperature, and once an hour the same rule decides whether that hour counts. When 72 hours have counted, the phase is complete.</p>
-</div>
-<svg class="pile" viewBox="0 0 600 372" role="img" aria-label="Cross-section of a compost pile with one probe in it. The sensor at 18 inches reads 142.6 degrees and the one at 36 inches reads 129.8. Their average, 136.2, is above the 131 degree pass line, so the hour counts.">
+<div class="cta"><button id="hplay" type="button">Play a phase</button><a href="#new">See what changed</a></div>
+</div><div>
+<svg class="pile" viewBox="0 0 600 372" role="img" aria-label="Cross-section of a compost pile with one probe in it. Sensors at 18 and 36 inches each report a temperature, and their average is compared with the 131 degree pass line. When playing, the pile heats, drops below the line, loses its hours, and holds 72 again.">
 <defs><radialGradient id="heat" cx=".5" cy=".56" r=".55"><stop offset="0" stop-color="#e0683a"/><stop offset=".45" stop-color="#ad2d00"/><stop offset="1" stop-color="#5b3a1e"/></radialGradient><clipPath id="mc"><path d="M8 352C90 330 150 80 262 66c22-3 54-3 76 0 112 14 172 264 254 286z"/></clipPath></defs>
-<g clip-path="url(#mc)"><rect width="600" height="372" fill="#7a7f49"/><path d="M58 352C130 322 176 118 268 106c20-3 44-3 64 0 92 12 138 216 210 246z" fill="url(#heat)"/><path d="M300 60C420 70 500 300 600 352V60z" fill="#0b172b" opacity=".2"/>
+<g clip-path="url(#mc)"><rect width="600" height="372" fill="#7a7f49"/><path d="M58 352C130 322 176 118 268 106c20-3 44-3 64 0 92 12 138 216 210 246z" fill="#43301d"/><path id="glow" d="M58 352C130 322 176 118 268 106c20-3 44-3 64 0 92 12 138 216 210 246z" fill="url(#heat)"/><path d="M300 60C420 70 500 300 600 352V60z" fill="#0b172b" opacity=".2"/>
 <g fill="none" stroke="#f2f2f2" stroke-opacity=".17" stroke-width="2"><path d="M160 250q46-16 92 0t96 0 92 0"/><path d="M205 200q32-12 62 0t66 0 62 0"/></g></g>
 <path d="M0 352h600" stroke="#99bab9" stroke-width="3"/>
 <g><rect x="295" y="30" width="10" height="196" rx="5" fill="#f2f2f2"/><rect x="280" y="12" width="40" height="26" rx="6" fill="#f2f2f2"/><circle cx="300" cy="25" r="4" fill="#3b6230"/></g>
 <g fill="#f2f2f2" stroke="#17263f" stroke-width="4"><circle cx="300" cy="136" r="10"/><circle cx="300" cy="208" r="10"/></g>
 <g stroke="#f2f2f2" stroke-opacity=".75" stroke-width="1.5"><path d="M314 136h170M314 208h170"/></g>
-<g font-family="var(--sans)" fill="#f2f2f2"><text x="492" y="133" font-size="25" font-weight="600">142.6 °F</text><text x="492" y="152" font-size="15">at 18″</text><text x="492" y="205" font-size="25" font-weight="600">129.8 °F</text><text x="492" y="224" font-size="15">at 36″</text>
-<text x="280" y="284" font-size="33" font-weight="600" text-anchor="middle">136.2 °F average</text><text x="280" y="309" font-size="17" text-anchor="middle">Above 131 °F, so this hour counts</text></g>
-<text x="8" y="26" font-family="var(--sans)" font-size="14" fill="#c3cbd6">Example reading, not to scale</text>
-</svg></div>
+<g font-family="var(--sans)" fill="#f2f2f2"><text x="492" y="133" font-size="25" font-weight="600" id="h18">142.6 °F</text><text x="492" y="152" font-size="15">at 18″</text><text x="492" y="205" font-size="25" font-weight="600" id="h36">129.8 °F</text><text x="492" y="224" font-size="15">at 36″</text>
+<text x="280" y="284" font-size="33" font-weight="600" text-anchor="middle" id="hav">136.2 °F average</text><text x="280" y="309" font-size="17" text-anchor="middle" id="hsay">Above 131 °F, so this hour counts</text></g>
+<text x="8" y="26" font-family="var(--sans)" font-size="14" fill="#c3cbd6" id="hwhen">Example reading, not to scale</text>
+</svg>
+<div class="hold num"><p><span><b id="hheld">41 of 72</b> hours held</span><span>Each square is an hour</span></p><div class="c72" id="hcells" aria-hidden="true"></div></div></div></div>
 <div class="facts num"><div><b>131 °F</b><span>the pass line, averaged over 18″ and 36″</span></div><div><b>72 hours</b><span>at or above it to complete a phase</span></div><div><b>4 hours</b><span>below the line, and the count is lost</span></div><div><b>Every hour</b><span>checked at about 20 past, day and night</span></div></div>
 </div></header>
-<nav aria-label="Sections"><div class="in"><a href="#hour">How an hour counts</a><a href="#try">See it run</a><a href="#states">Statuses</a><a href="#life">A phase’s life</a><a href="#alerts">Alerts</a><a href="#who">Who can do what</a><a href="#record">The record</a><a href="#safe">Soil features</a><a href="#limits">What to know</a></div></nav>
+<nav aria-label="Sections"><div class="in"><a href="#hour">Judge an hour</a><a href="#try">See it run</a><a href="#outcomes">Outcomes</a><a href="#new">What changed</a><a href="#states">Statuses</a><a href="#life">A phase’s life</a><a href="#alerts">Alerts</a><a href="#who">Who can do what</a><a href="#record">The record</a><a href="#safe">Soil features</a><a href="#limits">What to know</a><a href="#quiz">Test yourself</a></div></nav>
 <main>
 <section id="hour"><div class="in">
 <div class="head"><h2>How one hour is judged</h2><p>Every pile with a running phase goes through the same four steps, every hour. No person is involved.</p></div>
 <ol class="steps num"><li><time>9:00 to 9:59</time><b>Readings arrive</b><span>Each probe in the pile sends its temperatures. Probes marked Excluded are left out.</span></li><li><time>10:05</time><b>The hour is averaged</b><span>One figure for 18″ and one for 36″, across the pile’s probes.</span></li><li><time>10:20</time><b>The rule decides</b><span>The two depths are averaged together and compared with 131 °F.</span></li><li><time>Straight after</time><b>People are told</b><span>Only if something changed that they need to know: see <a href="#alerts">Alerts</a>.</span></li></ol>
-<div class="mt2"><h3>Six example hours</h3><div class="tw mt" style="margin-top:12px"><table class="stack num"><thead><tr><th>Hour</th><th class="r">18″</th><th class="r">36″</th><th class="r">Average</th><th>Decision</th></tr></thead><tbody>
-<tr><th scope="row">Both depths hot</th><td data-l="18″" class="r">142.6 °F</td><td data-l="36″" class="r">135.0 °F</td><td data-l="Average" class="r"><strong>138.8 °F</strong></td><td><strong>Counts.</strong> One more hour held.</td></tr>
-<tr><th scope="row">Exactly on the line</th><td data-l="18″" class="r">134.0 °F</td><td data-l="36″" class="r">128.0 °F</td><td data-l="Average" class="r"><strong>131.0 °F</strong></td><td><strong>Counts.</strong> The line itself passes.</td></tr>
-<tr><th scope="row">A hot top over a cooler core</th><td data-l="18″" class="r">144.0 °F</td><td data-l="36″" class="r">122.0 °F</td><td data-l="Average" class="r"><strong>133.0 °F</strong></td><td><strong>Counts.</strong> The average decides, not the coldest depth. See <a href="#limits">What to know</a>.</td></tr>
-<tr><th scope="row">Just short</th><td data-l="18″" class="r">135.2 °F</td><td data-l="36″" class="r">126.0 °F</td><td data-l="Average" class="r"><strong>130.6 °F</strong></td><td><strong>Doesn’t count.</strong> The grace period applies if hours are already held.</td></tr>
-<tr><th scope="row">One depth not reporting</th><td data-l="18″" class="r">139.1 °F</td><td data-l="36″" class="r">none</td><td data-l="Average" class="r"><strong>139.1 °F</strong></td><td><strong>Counts</strong>, on 18″ alone. The phase says “at 18″ only”.</td></tr>
-<tr><th scope="row">Nothing reported</th><td data-l="18″" class="r">none</td><td data-l="36″" class="r">none</td><td data-l="Average" class="r">none</td><td><strong>Skipped.</strong> Doesn’t count and doesn’t reset, but the grace clock keeps running.</td></tr>
-</tbody></table></div></div>
+<div class="mt2"><h3>Judge an hour yourself</h3><p class="m" style="margin-top:6px">Set the two depths and where the phase stands. The same rule Meridian uses gives the answer.</p>
+<div class="judge mt num"><div class="card"><div class="scale" id="scale" aria-hidden="true"><div class="t"></div><div class="p"></div><i class="dot" id="d18" style="background:var(--s18)"></i><i class="dot" id="d36" style="background:var(--s36)"></i><i class="dot av" id="dav"></i></div>
+<div class="keys" style="margin:0 0 12px"><span><i style="background:var(--s18)"></i>18″</span><span><i style="background:var(--s36)"></i>36″</span><span><i style="background:var(--ink)"></i>Average, the one that decides</span></div>
+<div class="g2"><div class="f"><label for="j18">At 18″ <output id="o18" for="j18"></output></label><input type="range" id="j18" min="90" max="165" step=".5" value="144"><label class="ck"><input type="checkbox" id="n18">18″ isn’t reporting</label></div>
+<div class="f"><label for="j36">At 36″ <output id="o36" for="j36"></output></label><input type="range" id="j36" min="90" max="165" step=".5" value="122"><label class="ck"><input type="checkbox" id="n36">36″ isn’t reporting</label></div></div>
+<p class="sm m" id="jl" style="margin:10px 0 8px">Where the phase stands before this hour</p><div class="pick" role="radiogroup" aria-labelledby="jl" id="jsit"></div></div>
+<div class="card verd"><div class="xs m">The decision</div><div class="big" id="javg"></div><span id="jchip"></span><p id="jwhy" aria-live="polite"></p><div style="margin-top:auto"><p class="sm" style="margin-bottom:8px"><strong id="jheld"></strong></p><div class="c72" id="jcells" aria-hidden="true"></div></div></div></div>
+<p class="sm m mt" style="margin-top:18px">Or load an example hour:</p><div class="pre num" id="jpre"></div></div>
 </div></section>
 <section id="try"><div class="in">
-<div class="head"><h2>See the rule run on six piles</h2><p>Pick a pile and move through its hours. The temperatures are made up; the rule deciding them is Meridian’s own, at the standard settings.</p></div>
-<div class="pick" role="radiogroup" aria-label="Example pile" id="pick"></div>
+<div class="head"><h2>Six piles, six stories, and one of your own</h2><p>Each card shows a pile’s hours as a strip and how it ended. Pick one to move through it hour by hour, or build your own. The temperatures are made up; the rule deciding them is Meridian’s, at the standard settings.</p></div>
+<div class="piles num" role="radiogroup" aria-label="Example pile" id="pick"></div>
+<div class="card own num" id="own" hidden><div class="f"><label for="w18">Peak at 18″ <output id="v18"></output></label><input type="range" id="w18" min="115" max="160" value="146"></div><div class="f"><label for="w36">Peak at 36″ <output id="v36"></output></label><input type="range" id="w36" min="100" max="155" value="134"></div><div class="f"><label for="wat">Trouble starts at <output id="vat"></output></label><input type="range" id="wat" min="26" max="110" value="70"></div><div class="f"><label for="wlen">And lasts <output id="vlen"></output></label><input type="range" id="wlen" min="0" max="24" value="3"><label class="ck"><input type="checkbox" id="wq">The probe goes silent; the pile stays hot</label></div></div>
 <p id="story" class="mt" style="margin-top:16px"></p>
 <div class="sim"><div class="card"><svg id="chart" role="img" aria-labelledby="ctitle"></svg><p id="ctitle" class="skip"></p>
 <div class="keys"><span><i class="l" style="background:var(--ink)"></i>Average</span><span><i class="l" style="background:var(--s18)"></i>18″</span><span><i class="l" style="background:var(--s36)"></i>36″</span></div>
-<div class="scrub"><button class="step" id="prev" aria-label="One hour back">‹</button><input type="range" id="hr" min="0" aria-label="Hour of the phase"><button class="step" id="next" aria-label="One hour on">›</button></div>
+<div class="scrub"><button class="step" id="play" style="width:auto;padding:0 16px;font-size:15px">Play</button><button class="step" id="prev" aria-label="One hour back">‹</button><input type="range" id="hr" min="0" aria-label="Hour of the phase"><button class="step" id="next" aria-label="One hour on">›</button></div>
 <div class="keys" aria-label="The band under the temperatures"><span><i style="background:var(--optimal)"></i>Counted</span><span><i style="background:var(--surface-3)"></i>Warming up</span><span><i class="hatch"></i>Hours at risk</span><span><i style="background:var(--dry)"></i>Hours lost</span><span><i style="background:var(--low)"></i>Below the line</span><span><i style="border:1px solid var(--control)"></i>No reading</span></div>
 </div><div class="card now num" id="now" aria-live="off"></div></div>
 <div class="g2 mt"><div class="card"><h3>What Meridian recorded and sent</h3><p class="xs m">Times are the hour that was judged; an alert goes out about 20 minutes after that hour ends. Select a line to go to it.</p><ul class="ev num" id="ev"></ul></div>
-<div class="card"><h3>The same phase, day by day</h3><div class="tw" style="margin-top:12px"><table class="num"><thead><tr><th>Day</th><th class="r">At 131 °F</th><th class="r">Held by midnight</th></tr></thead><tbody id="days"></tbody></table></div></div></div>
+<div class="card"><h3>The same phase, day by day</h3><div class="tw" style="margin-top:12px" tabindex="0" role="region" aria-label="Hours held, day by day"><table class="num"><thead><tr><th>Day</th><th class="r">At 131 °F</th><th class="r">Held by midnight</th></tr></thead><tbody id="days"></tbody></table></div></div></div>
+</div></section>
+<section id="outcomes"><div class="in">
+<div class="head"><h2>Four outcomes, and what each one leaves behind</h2><p>A phase either completes, is stopped short, loses its hours and carries on, or never gets hot. Here is what follows from each.</p></div>
+<div class="g2 num" id="outs"></div>
+<div class="mt2"><h3>How progress is worked out</h3><p class="m" style="margin-top:6px">Meridian calls it PFRP progress: completed phases out of the phases planned, plus the share of 72 hours the running phase has held. All three examples have two phases planned.</p>
+<div class="g3 mt num"><div class="card"><b>North windrow</b><div class="pf"><div><i class="d" style="width:100%"></i></div><div><i style="width:50%"></i></div></div><span class="big">75%</span><p class="sm m">Phase 1 complete. Phase 2 has 36 of 72 hours, half a phase. That is 1.5 of 2.</p></div>
+<div class="card"><b>East windrow</b><div class="pf"><div></div><div><i style="width:25%"></i></div></div><span class="big">12.5%</span><p class="sm m">Phase 1 was stopped at 40 hours, so it counts for nothing. Phase 2 has 18 of 72: 0.25 of 2.</p></div>
+<div class="card"><b>South windrow</b><div class="pf"><div><i class="d" style="width:100%"></i></div><div><i class="d" style="width:100%"></i></div></div><span class="big">100%</span><p class="sm m">Both phases complete: 2 of 2. With no number of phases planned, progress always reads 0%.</p></div></div></div>
+</div></section>
+<section id="new"><div class="in">
+<div class="head"><h2>What changed on December 22 and 23</h2><p>The rule is the same: 131 °F for 72 hours. What changed is which piles it covers, how carefully it counts, and what you can see and do.</p></div>
+<div class="g3 num"><div class="card"><h3>A phase stopped short no longer counts as done</h3><div class="ba"><div><span>Before</span><div class="bar1"><i style="width:62.5%"></i></div><b>62.5%</b></div><div><span>Now</span><div class="bar1"><i style="width:12.5%"></i></div><b>12.5%</b></div></div><p class="sm m">East windrow’s progress: phase 1 stopped at 40 hours, phase 2 at 18 of 72, two planned. Stopping used to be enough to earn a whole phase. A percentage may have gone down for this reason.</p></div>
+<div class="card"><h3>Hours that arrive late are counted</h3><div class="ba"><div><span>Before</span><div class="strip"><i class="k-ok" style="flex:30"></i><i class="k-none" style="flex:6"></i><i class="k-ok" style="flex:22"></i></div><b>52 h</b></div><div><span>Now</span><div class="strip"><i class="k-ok" style="flex:30"></i><i class="k-late" style="flex:6"></i><i class="k-ok" style="flex:22"></i></div><b>58 h</b></div></div><p class="sm m">58 hot hours, six of them received late (the odd block in the strip). They used to be skipped for good. Now the next hourly check notices and counts the phase again from its start.</p></div>
+<div class="card"><h3>A silent probe is reported</h3><div class="ba"><div><span>Before</span><div class="strip"><i class="k-ok" style="flex:20"></i><i class="k-none" style="flex:12"></i></div><b>No alert</b></div><div><span>Now</span><div class="strip"><i class="k-ok" style="flex:20"></i><i class="k-none" style="flex:6"></i><i class="k-lost" style="flex:0 0 5px"></i><i class="k-none" style="flex:6"></i></div><b>At 6 h</b></div></div><p class="sm m">Silent hours don’t count. A probe could go quiet and cost a phase its time without anyone being told. Followers now get a warning after six hours.</p></div></div>
+<div class="tw mt"><table class="stack"><thead><tr><th>Subject</th><th>Before</th><th>Now</th></tr></thead><tbody id="chg"></tbody></table></div>
 </div></section>
 <section id="states"><div class="in">
 <div class="head"><h2>What each status means</h2><p>The incident page and the field’s own Overview describe a phase in the same terms.</p></div>
+<div class="tw" style="padding:14px;margin-bottom:22px" tabindex="0" role="region" aria-label="How a phase moves between statuses"><svg class="map" viewBox="0 0 1000 268" role="img" aria-label="A phase starts warming up. Its first hour at 131 degrees moves it to at temperature, and the 72nd makes it complete. If it drops below the line its hours are at risk: back above within the grace period and they are kept, four hours after the last hot one they are lost and it is below the line, where the next hot hour starts the count from one. A pile still cold after 48 hours also goes from warming up to below the line.">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="var(--control)"/></marker></defs>
+<g fill="none" stroke="var(--control)" stroke-width="2" marker-end="url(#ah)"><path d="M190 52H400"/><path d="M590 52H796"/><path d="M460 82V184"/><path d="M530 184V84"/><path d="M400 216H192"/><path d="M100 82V184"/><path d="M170 184 404 78"/></g>
+<g stroke-width="1.5"><rect x="10" y="22" width="180" height="60" rx="8" fill="var(--surface-2)" stroke="var(--control)"/><rect x="402" y="22" width="188" height="60" rx="8" fill="var(--optimal-soft)" stroke="var(--optimal)"/><rect x="800" y="22" width="190" height="60" rx="8" fill="var(--optimal)" stroke="var(--optimal)"/><rect x="402" y="186" width="188" height="60" rx="8" fill="var(--dry-soft)" stroke="var(--dry)"/><rect x="10" y="186" width="180" height="60" rx="8" fill="var(--low-soft)" stroke="var(--low)"/></g>
+<g font-size="17" font-weight="600" text-anchor="middle"><text x="100" y="58" fill="var(--ink)">warming up</text><text x="496" y="58" fill="var(--optimal)">at temperature</text><text x="895" y="58" fill="var(--surface)">complete</text><text x="496" y="222" fill="var(--dry)">hours at risk</text><text x="100" y="222" fill="var(--low)">below the line</text></g>
+<g font-size="14.5" fill="var(--muted)"><text x="295" y="42" text-anchor="middle">first hour at 131 °F</text><text x="694" y="42" text-anchor="middle">72nd hour held</text><text x="450" y="152" text-anchor="end">drops below</text><text x="542" y="130">hot again inside the grace</text><text x="542" y="150">period: hours kept</text><text x="296" y="238" text-anchor="middle">4 hours after the last hot</text><text x="296" y="257" text-anchor="middle">one: hours lost</text><text x="90" y="128" text-anchor="end">48 h,</text><text x="90" y="147" text-anchor="end">still cold</text><text x="290" y="154">hot again:</text><text x="290" y="173">count from 1</text></g></svg></div>
+<p class="sm m" style="margin:-8px 0 22px">“No pile temperature” can appear at any point before a phase is complete. The phase picks up where it was when readings return, unless the first one back is below the line and the grace period has passed.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Status in Meridian</th><th>What is happening</th><th>What it asks of you</th></tr></thead><tbody>
 <tr><td><span class="chip c-neutral">warming up</span></td><td>Below 131 °F, nothing held yet, less than 48 hours since the start.</td><td>Nothing. New piles take a day or two to heat.</td></tr>
 <tr><td><span class="chip c-optimal">at temperature</span></td><td>At or above 131 °F. Hours are counting.</td><td>Nothing.</td></tr>
@@ -195,10 +263,8 @@ footer{border-top:1px solid var(--line);padding-block:28px 44px;font-size:15px;c
 <section id="life"><div class="in">
 <div class="head"><h2>A phase’s life, start to finish</h2><p>People open and close a phase. Meridian does the counting in between.</p></div>
 <ol class="life"><li class="done"><b>Turn the response on</b><span>The farm’s incident is marked “Compost response”, with how many phases are planned. Until then nothing is counted.</span></li><li class="done"><b>Start the phase</b><span>Pick the field and when it began. A start in the past is fine: hours already held are counted from the readings on file.</span></li><li class="done"><b>Hold 72 hours</b><span>Counted hourly. The phase completes by itself, and followers are told.</span></li><li class="done"><b>Day 12 reminder</b><span>One reminder that the pile is due to be turned, complete or not. It is a prompt to check, not permission to turn.</span></li><li><b>Stop, then start the next</b><span>A person stops the phase. The next one on that field starts again from zero.</span></li></ol>
-<div class="mt2"><h3>How progress is worked out</h3><p class="m" style="margin-top:6px">Meridian calls it PFRP progress: completed phases out of the phases planned, plus the share of 72 hours the running phase has held. All three examples have two phases planned.</p>
-<div class="g3 mt num"><div class="card"><b>North windrow</b><div class="pf"><div><i class="d" style="width:100%"></i></div><div><i style="width:50%"></i></div></div><span class="big">75%</span><p class="sm m">Phase 1 complete. Phase 2 has 36 of 72 hours, half a phase. That is 1.5 of 2.</p></div>
-<div class="card"><b>East windrow</b><div class="pf"><div></div><div><i style="width:25%"></i></div></div><span class="big">12.5%</span><p class="sm m">Phase 1 was stopped at 40 hours, so it counts for nothing. Phase 2 has 18 of 72: 0.25 of 2.</p></div>
-<div class="card"><b>South windrow</b><div class="pf"><div><i class="d" style="width:100%"></i></div><div><i class="d" style="width:100%"></i></div></div><span class="big">100%</span><p class="sm m">Both phases complete: 2 of 2. With no number of phases planned, progress always reads 0%.</p></div></div></div>
+<div class="card mt2"><h3>Two phases on one pile, over 28 days</h3><p class="sm m" style="margin:6px 0 20px">An example. The 72 hours are done by day 4. Most of a phase is the pile finishing its cycle before it is turned.</p><div class="cal num" id="cal"></div>
+<div class="keys" style="margin-top:14px"><span><i style="background:var(--surface-3);box-shadow:inset 0 0 0 1px var(--control)"></i>Warming up</span><span><i class="k-ok"></i>Counting 72 hours</span><span><i class="k-wait" style="border-left:1px solid var(--optimal)"></i>Complete, still running</span><span><i style="background:var(--ink);width:4px;height:14px;vertical-align:-2px"></i>Day 12 reminder</span></div></div>
 <div class="mt2"><h3>What Meridian won’t let anyone do</h3><p class="m" style="margin-top:6px">These hold for every account, so the same hot hour can’t be used twice and a finished result can’t be taken apart.</p>
 <div class="tw mt"><table class="stack"><thead><tr><th>Refused</th><th>Why</th></tr></thead><tbody>
 <tr><th scope="row">Two phases running on one field</th><td>Both would count the same hours.</td></tr>
@@ -223,14 +289,14 @@ footer{border-top:1px solid var(--line);padding-block:28px 44px;font-size:15px;c
 </div></section>
 <section id="who"><div class="in">
 <div class="head"><h2>Who can do what</h2><p>There are two questions: what kind of account you have, and what your role is in the organization that owns the farm. No account of any kind can mark a phase complete or type in held hours.</p></div>
-<div class="tw"><table class="wide stick"><thead><tr><th>Action</th><th>Administrator</th><th>Staff</th><th>Grower, Admin</th><th>Grower, Member</th></tr></thead><tbody id="rbac"></tbody></table></div>
+<div class="tw" tabindex="0" role="region" aria-label="Who can do what, by account"><table class="wide stick"><thead><tr><th>Action</th><th>Administrator</th><th>Staff</th><th>Grower, Admin</th><th>Grower, Member</th></tr></thead><tbody id="rbac"></tbody></table></div>
 <div class="g2 mt"><div class="card"><h3>The accounts</h3><p class="sm m" style="margin-top:6px"><strong>Administrator</strong> and <strong>Staff</strong> are BMP Logic’s own accounts and reach every farm. A <strong>Grower</strong> reaches only their organization’s farms, as an <strong>Admin</strong> who can run a response or a <strong>Member</strong> who can look. A <strong>Contact</strong> is a name on file and sees no farms.</p></div>
 <div class="card"><h3>Changing the standard itself</h3><p class="sm m" style="margin-top:6px">Only an Administrator can change a field’s pass temperature or hours, for a program with a different rule. Each change is logged with who, when, and the old and new values. If either differs from 131 °F for 72 hours, the compliance report and its spreadsheet say so in writing.</p></div></div>
 </div></section>
 <section id="record"><div class="in">
 <div class="head"><h2>What goes on the record</h2><p>The compliance report covers one month of one incident, on screen, as a PDF or as a spreadsheet per field. These figures come from the example piles above, as if they stood on one farm.</p></div>
-<h3>Compost phases, October 2026</h3><div class="tw" style="margin-top:12px"><table class="wide num"><thead><tr><th>Field</th><th>Started</th><th>Hours held</th><th>Result</th><th>Completed</th></tr></thead><tbody id="rep"></tbody></table></div>
-<div class="mt2"><h3>Hours at temperature, by day</h3><p class="m sm" style="margin-top:6px">Hours at or above 131 °F, out of the hours that reported. A day’s average can look fine while hours inside it fell short; this shows them.</p><div class="tw" style="margin-top:12px"><table class="wide num stick"><thead id="hh"></thead><tbody id="hb"></tbody></table></div></div>
+<h3>Compost phases, October 2026</h3><div class="tw" style="margin-top:12px" tabindex="0" role="region" aria-label="Compost phases, October 2026"><table class="wide num"><thead><tr><th>Field</th><th>Started</th><th>Hours held</th><th>Result</th><th>Completed</th></tr></thead><tbody id="rep"></tbody></table></div>
+<div class="mt2"><h3>Hours at temperature, by day</h3><p class="m sm" style="margin-top:6px">Hours at or above 131 °F, out of the hours that reported. A day’s average can look fine while hours inside it fell short; this shows them.</p><div class="tw" style="margin-top:12px" tabindex="0" role="region" aria-label="Hours at temperature, by day"><table class="wide num stick"><thead id="hh"></thead><tbody id="hb"></tbody></table></div></div>
 <div class="g2 mt2"><div><h3>Every phase keeps its history</h3><p class="m" style="margin-top:6px">Entries are added, never edited, with the person’s name. “Hourly count” means Meridian’s own check did it. The incident keeps the same kind of history, including who turned “Compost response” on or off.</p></div>
 <div class="card"><b>Phase 1, East windrow</b> <span class="chip c-dry">stopped, not completed</span><ul class="ev num" style="font-size:15px" id="hist"></ul></div></div>
 </div></section>
@@ -258,6 +324,10 @@ footer{border-top:1px solid var(--line);padding-block:28px 44px;font-size:15px;c
 <details><summary>Does changing a field’s threshold recount a running phase?</summary><div><p>Not at once. The new figure applies from the next hour. If the phase is later counted again for another reason, today’s threshold is used for all of it.</p></div></details>
 <details><summary>Do crop fields on the same farm get compost alerts?</summary><div><p>No. A field is judged only while a phase is running on it, and someone has to start that phase.</p></div></details>
 </div></div></section>
+<section id="quiz"><div class="in">
+<div class="head"><h2>What would Meridian do?</h2><p>Five situations that come up on a working pile. Pick an answer to see the rule behind it.</p></div>
+<ol class="quiz num" id="qz"></ol><p class="mt" id="score" aria-live="polite"></p>
+</div></section>
 </main>
 <footer><div class="in"><p>Meridian by BMP Logic. Internal: please don’t share outside the organization. Describes Meridian as of December 24, 2026, at its standard settings. All farms, piles and readings shown are examples.</p></div></footer>
 <script>
@@ -277,16 +347,20 @@ quiet:{n:'Silent probe',f:'Lane 4 windrow',len:120,p:[...up,[48,147,137],[119,14
 top:{n:'Hot top, cooler core',f:'Lane 5 windrow',len:120,p:[[0,80,66],[12,118,88],[24,142,117],[48,147,121],[119,145,122]],s:()=>`18″ is well over the line and 36″ never reaches it. The average passes, so the phase completes. This is why the report prints both depths.`}};
 const at=(p,h,k)=>{let i=1;while(i<p.length-1&&p[i][0]<h)i++;const[a,b]=[p[i-1],p[i]];return a[k]+(b[k]-a[k])*Math.min(1,(h-a[0])/(b[0]-a[0]))};
 const r1=x=>Math.round(x*10)/10;
-// UsdaPhaseRule::advance(), with UsdaAlertEvaluator's silent alert and 12-hour repeat window.
+// UsdaPhaseRule::advance(): the one copy of the rule on this page.
+function step({held,last,done},avg,h,age){let o;
+if(avg==null)o='no_data';else if(done!=null)o='holding';
+else if(avg>=PASS){held++;last=h;o='counted';if(held>=HOLD){done=h;o='completed'}}
+else if(last==null)o=age<COLD?'warming':'cold';
+else if(h-last<GRACE)o='grace';else{held=0;last=null;o='reset'}
+return{held,last,done,o}}
+// A whole phase, with UsdaAlertEvaluator's silent alert and 12-hour repeat window.
 function run(s){let held=0,last=null,done=null,seen=null;const sent={},rows=[],ev=[{h:0,t:'Phase started',c:'by a person'}];
 const say=(k,h,t,c)=>{if(sent[k]!=null&&h-sent[k]<AGAIN)return;sent[k]=h;ev.push({h,t,c})};
 for(let h=0;h<s.len;h++){const age=h+1-1/3600;let a=null,b=null,o;
 if(!(s.gap&&h>=s.gap[0]&&h<s.gap[1])){a=r1(at(s.p,h,1)+Math.sin(h*1.7)*.7);b=r1(at(s.p,h,2)+Math.sin(h*1.1+2)*.6)}
 const avg=a==null?null:Math.round((a+b)/2*100)/100,was=held;
-if(avg==null)o='no_data';else if(done!=null)o='holding';
-else if(avg>=PASS){held++;last=h;o='counted';if(held>=HOLD){done=h;o='completed'}}
-else if(last==null)o=age<COLD?'warming':'cold';
-else if(h-last<GRACE)o='grace';else{held=0;last=null;o='reset'}
+({held,last,done,o}=step({held,last,done},avg,h,age));
 if(avg!=null)seen=h;
 if(held===1&&was===0)ev.push({h,t:'First hour counted',c:'shown on the phase'});
 if(o==='completed')say(o,h,`Phase complete: ${HOLD}${NB}hours held`,'alert, Complete');
@@ -296,9 +370,21 @@ if(o==='no_data'&&done==null&&h-(seen??0)>=SILENT)say('silent',h,`No pile temper
 rows.push({h,a,b,avg,o,held,was,last})}
 return{...s,rows,ev,held,done}}
 const R=Object.fromEntries(Object.entries(P).map(([k,s])=>[k,run(s)]));
+const all=Object.values(R);
+P.own={n:'Build your own',f:'Your windrow',len:168};
+const val=id=>+$(id).value;
+function own(){const a=val('w18'),b=val('w36'),d=val('wat'),n=val('wlen'),q=$('wq').checked;
+P.own.p=[[0,76,71],[24,a,b],...(n&&!q?[[d-1,a,b],[d,Math.min(a,122),Math.min(b,112)],[d+n-1,Math.min(a,122),Math.min(b,112)],[d+n,a,b]]:[]),[167,a,b]].filter((x,i,l)=>!i||x[0]>l[i-1][0]);
+P.own.gap=n&&q?[d,d+n]:null;P.own.s=()=>'Set how hot each depth gets, and when trouble starts. Try a dip of three hours, then four.';
+$('v18').textContent=a+NB+'°F';$('v36').textContent=b+NB+'°F';$('vat').textContent='hour '+d;$('vlen').textContent=n?hrs(n):'no trouble';R.own=run(P.own)}
+own();
+const K={counted:'ok',completed:'ok',holding:'ok',warming:'warm',grace:'risk',reset:'lost',cold:'cold',no_data:'none'};
+const strip=s=>{const o=[];for(const r of s.rows){const k=K[r.o];o.at(-1)?.k===k?o.at(-1).n++:o.push({k,n:1})}return`<span class="strip" aria-hidden="true">${o.map(x=>`<i class="k-${x.k}" style="flex:${x.n}"></i>`).join('')}</span>`};
+const ending=s=>{const lost=s.rows.filter(r=>r.o==='reset').reduce((n,r)=>n+r.was,0),l=lost?`Loses ${hrs(lost)}. `:'';return s.done!=null?`${l}Completes in ${hrs(s.done+1)}.`:l+(s.held?`${s.held} of 72 held after ${s.len/24}${NB}days.`:`Nothing held after ${s.len/24}${NB}days.`)};
+const cells=(n,c='h')=>Array.from({length:72},(_,k)=>k<n?`<i class="${c}"></i>`:'<i></i>').join('');
 let cur='clean',i=0;
 const chip={counted:['at temperature','optimal'],completed:['complete, ready to stop','optimal'],holding:['complete, ready to stop','optimal'],grace:['below the line, hours at risk','dry'],reset:['below the line','low'],cold:['below the line','low'],warming:['warming up','neutral'],no_data:['no pile temperature','low']};
-function why(r){const f=r.avg?.toFixed(1)+NB+'°F';switch(r.o){
+function why(r,done=R[cur].done){const f=r.avg?.toFixed(1)+NB+'°F';switch(r.o){
 case'counted':return`${f} is at or above 131${NB}°F, so this hour counts: ${r.held} of 72.`;
 case'completed':return`This is the 72nd hour at temperature. The phase is complete, and its result is final.`;
 case'holding':return`Already complete. Later hours change nothing, hot or cold.`;
@@ -306,7 +392,7 @@ case'warming':return`${f} is below the line, but nothing is held yet and the pha
 case'cold':return`${f} is below the line, with nothing held and more than 48 hours gone. Followers are warned, at most every 12 hours.`;
 case'grace':return`${f} is below the line. The last hot hour was ${hrs(r.h-r.last)} ago, inside the 4-hour grace period, so the ${hrs(r.held)} held are kept for now.`;
 case'reset':return`${f}, and four hours since the last hot one. The grace period is over, so the ${hrs(r.was)} held are lost.`;
-case'no_data':return r.held&&R[cur].done==null?`No reading. The hour doesn’t count and nothing is reset. If the first reading back is hot, the ${hrs(r.held)} held are safe.`:`No reading, so there is nothing to judge.`}}
+case'no_data':return r.held&&done==null?`No reading. The hour doesn’t count and nothing is reset. If the first reading back is hot, the ${hrs(r.held)} held are safe.`:`No reading, so there is nothing to judge.`}}
 const col={counted:'var(--optimal)',completed:'var(--optimal)',holding:'var(--optimal)',warming:'var(--surface-3)',grace:'url(#hx)',reset:'var(--dry)',cold:'var(--low)',no_data:'none'};
 let geo;
 function draw(){const s=R[cur],W=$('chart').clientWidth||600,H=$('chart').clientHeight||392,L=42,Rr=12,n=s.len,x=h=>L+(h+.5)/n*(W-L-Rr),w=(W-L-Rr)/n;
@@ -331,27 +417,94 @@ $('now').innerHTML=`<div class="xs m">${when(i)}, hour ${i+1} of the phase</div>
 $('hr').value=i;$('hr').setAttribute('aria-valuetext',`${when(i)}: ${l}, ${r.held} of 72 hours held`)}
 const go=n=>{i=Math.max(0,Math.min(R[cur].len-1,n));mark();now()};
 const days=s=>{const o=[];for(const r of s.rows){const d=fmt(T0+r.h*36e5,{weekday:'short',month:'short',day:'numeric'});let e=o.at(-1);if(e?.d!==d)o.push(e={d,rep:0,ok:0});if(r.avg!=null)e.rep++;if(r.avg>=PASS)e.ok++;e.held=r.held}return o};
-function pick(k){cur=k;const s=R[k];for(const b of $('pick').children){const on=b.dataset.k===k;b.setAttribute('aria-checked',on);b.tabIndex=on?0:-1}
+function pick(k){stop();cur=k;$('own').hidden=k!=='own';const s=R[k];for(const b of $('pick').children){const on=b.dataset.k===k;b.setAttribute('aria-checked',on);b.tabIndex=on?0:-1}
 $('story').textContent=s.s();$('hr').max=s.len-1;$('ctitle').textContent=`${s.n}: hourly pile temperature against the 131 °F pass line, and hours held. The day-by-day table below has the figures.`;
-const key=s.ev.find(e=>/lost|No pile|Below/.test(e.t))?.h;i=key??(k==='dip'?60:s.done);
+const key=s.ev.find(e=>/lost|No pile|Below/.test(e.t))?.h;i=k==='own'?Math.min(val('wat')+val('wlen'),s.len-1):key??(k==='dip'?60:s.done);
 $('ev').innerHTML=s.ev.map(e=>`<li><button data-h="${e.h}"><span>${when(e.h)}</span><b style="font-weight:500">${e.t} <span style="font-weight:400">(${e.c})</span></b></button></li>`).join('');
 $('days').innerHTML=days(s).map(d=>`<tr><th scope="row">${d.d}</th><td class="r">${d.ok} of ${d.rep}</td><td class="r"><strong>${d.held}</strong></td></tr>`).join('');draw();now()}
-$('pick').innerHTML=Object.entries(P).map(([k,s])=>`<button role="radio" data-k="${k}">${s.n}</button>`).join('');
-$('pick').onclick=e=>e.target.dataset.k&&pick(e.target.dataset.k);
-$('pick').onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!d)return;e.preventDefault();const c=[...$('pick').children],b=c[(c.findIndex(x=>x.dataset.k===cur)+d+c.length)%c.length];b.focus();pick(b.dataset.k)};
-$('hr').oninput=e=>go(+e.target.value);$('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);
-$('ev').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.h)};
+const face=k=>`<b>${P[k].n}</b>${strip(R[k])}<span>${ending(R[k])}</span>`;
+$('pick').innerHTML=Object.keys(P).map(k=>`<button role="radio" type="button" data-k="${k}">${face(k)}</button>`).join('');
+$('pick').onclick=e=>{const b=e.target.closest('button');if(b)pick(b.dataset.k)};
+for(const id of['w18','w36','wat','wlen','wq'])$(id).oninput=()=>{own();$('pick').lastElementChild.innerHTML=face('own');pick('own')};
+// One player, shared by the hero and the simulator. Started by a click, or once on arrival; ends by itself.
+let timer=null,ended=null;
+function stop(){clearInterval(timer);timer=null;const f=ended;ended=null;f?.()}
+function play(ms,tick,onEnd){stop();ended=onEnd;timer=setInterval(()=>{if(tick()===false)stop()},ms)}
+$('play').onclick=()=>{if($('play').textContent==='Pause')return stop();if(i>=R[cur].len-1)go(0);$('play').textContent='Pause';play(110,()=>{go(i+1);return i<R[cur].len-1},()=>$('play').textContent='Play')};
+function arrow(e,g){const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!d)return;e.preventDefault();const c=[...g.children],b=c[(c.indexOf(e.target.closest('button'))+d+c.length)%c.length];b.focus();return b}
+$('pick').onkeydown=e=>{const b=arrow(e,$('pick'));if(b)pick(b.dataset.k)};
+$('hr').oninput=e=>{stop();go(+e.target.value)};$('prev').onclick=()=>{stop();go(i-1)};$('next').onclick=()=>{stop();go(i+1)};
+$('ev').onclick=e=>{const b=e.target.closest('button');if(b){stop();go(+b.dataset.h)}};
 const point=e=>{const b=$('chart').getBoundingClientRect();go(Math.floor((e.clientX-b.left-geo.L)/(geo.W-geo.L-geo.Rr)*geo.n))};
-$('chart').onpointerdown=point;$('chart').onpointermove=e=>{if(e.pointerType==='mouse'||e.buttons)point(e)};
+$('chart').onpointerdown=e=>{stop();point(e)};$('chart').onpointermove=e=>{if(!timer&&(e.pointerType==='mouse'||e.buttons))point(e)};
 $('rbac').innerHTML=[['See incidents, phases and the report',1,1,1,1],['Choose their own alerts',1,1,1,1],['Open, edit or terminate an incident',1,1,1,0],['Turn “Compost response” on or off',1,1,1,0],['Set how many phases are planned',1,1,1,0],['Start, stop or reopen a phase',1,1,1,0],['Correct a phase’s start, name or notes',1,1,1,0],['Change the pass temperature, hours, grace period or turning day',1,0,0,0],['Mark a phase complete by hand',0,0,0,0]].map(([a,...c])=>`<tr><th scope="row">${a}</th>${c.map(v=>`<td class="${v?'yes':'no'}">${v?'Yes':'No'}</td>`).join('')}</tr>`).join('');
-const all=Object.values(R);
 $('rep').innerHTML=all.map(s=>`<tr><th scope="row">${s.f}</th><td>${stamp(0)}</td><td>${s.held} of 72${NB}h</td><td><span class="chip c-${s.done!=null?'optimal':'neutral'}">${s.done!=null?'Completed':'In progress'}</span></td><td>${s.done!=null?stamp(s.done+1-1/60):'Not yet'}</td></tr>`).join('');
 const D=days(R.reset).map(d=>d.d);
 $('hh').innerHTML='<tr><th>Field</th>'+D.map(d=>`<th>${d.replace(/^\w+, /,'')}</th>`).join('')+'</tr>';
 $('hb').innerHTML=all.map(s=>{const m=days(s);return`<tr><th scope="row">${s.f}</th>${D.map((_,k)=>m[k]?`<td class="cell"><b>${m[k].ok}</b> of ${m[k].rep}<div class="meter"><i class="d" style="width:${m[k].rep?m[k].ok/m[k].rep*100:0}%"></i></div></td>`:'<td class="cell no">–</td>').join('')}</tr>`}).join('');
 $('hist').innerHTML=[['Oct 5, 9:00 AM','Started','J. Alvarez'],['Oct 7, 4:12 PM','Start time corrected','J. Alvarez'],['Oct 7, 4:12 PM','Recounted: 26 to 31 hours','J. Alvarez'],['Oct 8, 2:59 AM','Reset: 38 hours lost, grace period exceeded','Hourly count'],['Oct 11, 8:30 AM','Stopped short at 40 hours','R. Chen, Staff']].map(([a,b,c])=>`<li style="padding:9px 0"><strong style="font-weight:500">${b}</strong><br><span class="xs">${a} · ${c}</span></li>`).join('');
-pick('reset');const ro=new ResizeObserver(draw);ro.observe($('chart'));
-globalThis.__sim=R;
+// Judge an hour
+const SIT=[['A new pile, 20 hours in',0,null,20],['Three days in, nothing held',0,null,72],['40 hours held, last hour hot',40,1,90],['40 held, three cold hours already',40,4,90],['71 hours held, last hour hot',71,1,120]];
+const PRE=[['Both depths hot',142.5,135,2],['Exactly on the line',134,128,2],['Hot top, cooler core',144,122,2],['Just short',135,126,2],['One depth not reporting',139,null,2],['Nothing reported',null,null,2]];
+let sit=2;
+function judge(){const a=$('n18').checked?null:val('j18'),b=$('n36').checked?null:val('j36'),t=[a,b].filter(x=>x!=null),avg=t.length?t.reduce((x,y)=>x+y)/t.length:null,[,held,ago,age]=SIT[sit],h=200;
+const r={h,was:held,avg,...step({held,last:ago==null?null:h-ago,done:null},avg,h,age)},pos=v=>(v-90)/75*100+'%',f=v=>v==null?'none':v.toFixed(1)+NB+'°F';
+$('o18').textContent=f(a);$('o36').textContent=f(b);$('j18').disabled=a==null;$('j36').disabled=b==null;
+for(const[id,v]of[['d18',a],['d36',b],['dav',avg]]){$(id).hidden=v==null;if(v!=null)$(id).style.left=pos(v)}
+const[l,c]=r.o==='reset'?['doesn’t count, hours lost','dry']:r.o==='completed'?['counts, and completes the phase','optimal']:r.o==='counted'?['counts','optimal']:r.o==='grace'?['doesn’t count, hours at risk','dry']:r.o==='no_data'?['skipped','low']:['doesn’t count',r.o==='cold'?'low':'neutral'];
+let w=why(r,null);if(r.avg>=PASS&&t.length>1&&Math.min(a,b)<PASS)w+=` The average decides, not the coldest depth, which is ${f(Math.min(a,b))}.`;if(t.length===1)w+=` It is judged on one depth, and the phase says “at ${a==null?36:18}″ only”.`;if(r.o==='no_data'&&held)w+=' The grace clock keeps running.';
+$('javg').textContent=avg==null?'No reading':f(avg)+' average';$('jchip').className='chip c-'+c;$('jchip').textContent=l;$('jwhy').textContent=w;
+$('jheld').textContent=`${r.held} of 72${NB}h held after this hour`;$('jcells').innerHTML=r.o==='reset'?cells(held,'x'):cells(r.held);
+[...$('jsit').children].forEach((x,k)=>{x.setAttribute('aria-checked',k===sit);x.tabIndex=k===sit?0:-1})}
+$('scale').style.setProperty('--pl',(PASS-90)/75*100+'%');
+$('jsit').innerHTML=SIT.map(([n],k)=>`<button role="radio" type="button" data-n="${k}">${n}</button>`).join('');
+const setSit=b=>{if(b){sit=+b.dataset.n;judge()}};$('jsit').onclick=e=>setSit(e.target.closest('button'));$('jsit').onkeydown=e=>setSit(arrow(e,$('jsit')));
+$('jpre').innerHTML=PRE.map(([n,a,b],k)=>`<button type="button" data-n="${k}">${n}<span>18″ ${a==null?'none':a.toFixed(1)+NB+'°F'}, 36″ ${b==null?'none':b.toFixed(1)+NB+'°F'}</span></button>`).join('');
+$('jpre').onclick=e=>{const b=e.target.closest('button');if(!b)return;const[,x,y,z]=PRE[b.dataset.n];$('n18').checked=x==null;$('n36').checked=y==null;if(x!=null)$('j18').value=x;if(y!=null)$('j36').value=y;sit=z;judge()};
+for(const id of['j18','j36','n18','n36'])$(id).oninput=judge;judge();
+// Outcomes
+$('outs').innerHTML=[['It completes','completed','optimal',72,'h',['“Completed”, with the hour it happened.','One whole phase.','Followers of the field, once.','No. A pile that cools off afterward can’t undo it.','Stop the phase, turn the pile once that is approved, start the next.']],
+['It is stopped short','stopped, not completed','dry',40,'s',['“Stopped, not completed”, with its 40 hours.','Nothing, however close it was.','Nobody. A person did it, and the history says who.','Yes. It can be reopened until the next phase starts, and is counted again from its start.','Reopen it, or start a new phase from zero.']],
+['It loses its hours and carries on','below the line','low',44,'x',['The history keeps “Reset: 44 hours lost”. The report shows it in progress.','Back to nothing for this phase.','Followers, as a Critical alert with the hours lost.','It recovers by itself: the next hot hour is hour 1.','Find out why it cooled. Check moisture, air and cover.']],
+['It never gets hot','below the line','low',0,'h',['In progress, 0 of 72 hours.','Nothing.','Followers, as a Warning after 48 hours, then every 12 at most.','Yes. Counting starts with its first hour at 131 °F.','Check moisture, air and cover. There are no hours to lose yet.']]].map(([t,c,tone,n,k,d])=>`<article class="card out"><h3>${t} <span class="chip c-${tone}">${c}</span></h3><div class="c72" aria-hidden="true">${cells(n,k)}</div><dl>${['On the record','Toward progress','Who is told','Can it change?','What to do'].map((q,j)=>`<dt>${q}</dt><dd>${d[j]}</dd>`).join('')}</dl></article>`).join('');
+$('chg').innerHTML=[['Which piles are covered','Only fields using one type of probe setup.','Any field whose probe reports a pile temperature, once the farm’s incident is marked “Compost response”.'],
+['Starting and stopping','The app showed phases but had no buttons for them.','Start, stop, reopen and correct a phase from the incident page. A start in the past counts the hours already on file.'],
+['Staff accounts','Refused.','Staff can run a response on any farm, as a farm’s own Admins can.'],
+['Held hours reset','The alert didn’t say how much was lost.','It gives the number of hours, and the phase’s history keeps it.'],
+['Turning the pile','No reminder.','A day count on every running phase and one reminder on day 12.'],
+['History','A phase showed only where it stood.','Every start, stop, edit, reset and recount, with the time and who did it.'],
+['Compliance report','This month only, as daily average temperatures.','Any month, with each phase’s result and the hours at temperature each day.'],
+['On the field’s page','No sign that a phase was running.','A Compost phase card on the field’s Overview.']].map(([a,b,c])=>`<tr><th scope="row">${a}</th><td data-l="Before">${b}</td><td data-l="Now"><strong style="font-weight:500">${c}</strong></td></tr>`).join('');
+// Calendar: 22 hours to heat, 72 held, stopped on day 14
+const D28=x=>x/28*100+'%',lane=o=>[['k-warm',0,22/24],['k-ok',22/24,3],['k-wait',94/24,14-94/24]].map(([c,a,w])=>`<i class="${c}" style="left:${D28(o+a)};width:${D28(w)}"></i>`).join('')+`<i class="d12" style="left:${D28(o+12)}"></i>`;
+$('cal').innerHTML=`<b>Phase 1</b><div class="lane">${lane(0)}</div><b>Phase 2</b><div class="lane">${lane(14)}</div><b>Progress</b><div class="lane" style="height:56px"><svg viewBox="0 0 28 100" preserveAspectRatio="none" width="100%" height="100%" style="display:block" aria-hidden="true"><path d="M0 100H.92L3.92 50H14.92L17.92 0H28V100Z" fill="var(--accent)" fill-opacity=".25"/></svg><span style="position:absolute;left:${D28(4.6)};bottom:4px;font-weight:600">50%</span><span style="position:absolute;left:${D28(18.6)};bottom:4px;font-weight:600">100%</span></div><span></span><div class="axis">${[0,7,14,21,28].map(d=>`<span style="left:${D28(d)}">${d?'':'Day '}${d}</span>`).join('')}</div>`;
+// Quiz
+const Q=[['A pile has held 50 hours. It reads 125 °F for three hours, then 138 °F. How many hours are held now?',['54','51','1'],1,'The three cold hours fall inside the grace period, so the 50 are kept. They don’t count themselves, and the hot hour makes 51.'],
+['18″ reads 144 °F and 36″ reads 120 °F. Does the hour count?',['Yes','No, 36″ is too cold','It is skipped'],0,'The average is 132 °F, which passes. An approver may still ask about 36″, so the report prints both depths.'],
+['A probe goes silent with 30 hours held. Nine hours later its first reading is 128 °F. What happens?',['The 30 hours are kept','The 30 hours are lost','The phase is stopped'],1,'Silence alone never resets a count, but the grace clock keeps running through it. The first reading back is below the line, more than four hours after the last hot one.'],
+['A phase completed on Monday. By Wednesday the pile has cooled to 90 °F. What does the phase say?',['Below the line','Complete','Hours at risk'],1,'Once 72 hours have counted, the result is final.'],
+['Two phases are planned. The first is stopped at 70 hours and nothing else has run. What is the progress?',['0%','48.6%','50%'],0,'Only a completed phase counts once it is stopped. Two more hot hours would have made it 50%. It can still be reopened.']];
+$('qz').innerHTML=Q.map(([q,o],n)=>`<li class="card" data-n="${n}"><h3 id="q${n}">${q}</h3><div class="opts" role="group" aria-labelledby="q${n}">${o.map((x,k)=>`<button type="button" data-k="${k}">${x}</button>`).join('')}</div><p class="a" aria-live="polite"></p></li>`).join('');
+const first={};
+$('qz').onclick=e=>{const b=e.target.closest('button');if(!b)return;const li=b.closest('li'),n=+li.dataset.n,ok=+b.dataset.k===Q[n][2];first[n]??=ok;for(const x of li.querySelectorAll('button'))x.className='';b.className=ok?'right':'wrong';li.querySelector('.a').innerHTML=`<strong>${ok?'Right.':'Not quite.'}</strong> `+(ok?Q[n][3]:'Try another answer.');
+const v=Object.values(first);if(v.length===Q.length)$('score').textContent=`${v.filter(Boolean).length} of ${Q.length} right on the first try.`};
+// Hero
+const HR=R.reset.rows,mix=(a,b,t)=>Math.max(a,Math.min(b,t));let hi=0;
+$('hcells').innerHTML=cells(0);
+function hero(n){hi=n;const r=HR[n],f=v=>v.toFixed(1)+' °F',say={warming:'Warming up, nothing held yet',counted:'Above 131 °F, so this hour counts',completed:'72 hours held. Phase complete',grace:`Below the line, ${r.held} hours at risk`,reset:`Grace period over, ${r.was} hours lost`,cold:'Below the line, nothing held'}[r.o];
+$('h18').textContent=f(r.a);$('h36').textContent=f(r.b);$('hav').textContent=f(r.avg)+' average';$('hsay').textContent=say;$('hwhen').textContent=`Example pile, hour ${n+1}: ${when(n)}`;$('glow').style.opacity=mix(.08,1,(r.avg-75)/62);
+$('hheld').textContent=`${r.held} of 72`;const lost=r.o==='reset'?r.was:0;[...$('hcells').children].forEach((c,k)=>c.className=lost?(k<lost?'x':''):k<r.held?(r.o==='grace'?'x':'h'):'')}
+const hbtn=$('hplay');
+function heroPlay(){if(hi>=R.reset.done)hero(0);hbtn.textContent='Pause';let hold=0;play(95,()=>{if(hold-->0)return;hero(hi+1);if(HR[hi].o==='reset')hold=12;return hi<R.reset.done},()=>hbtn.textContent=hi>=R.reset.done?'Play it again':'Play a phase')}
+hbtn.onclick=()=>hbtn.textContent==='Pause'?stop():heroPlay();
+// Where you are
+const links=[...document.querySelectorAll('nav a')],bar=document.querySelector('nav .in');
+const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)for(const a of links){const on=a.hash==='#'+e.target.id;if(on){a.setAttribute('aria-current','true');bar.scrollTo({left:a.offsetLeft-bar.clientWidth/2+a.offsetWidth/2})}else a.removeAttribute('aria-current')}},{rootMargin:'-20% 0px -75%'});
+for(const x of document.querySelectorAll('main>section'))spy.observe(x);
+pick('reset');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches||location.hash)hero(63);else{hero(0);heroPlay()}
+const ro=new ResizeObserver(draw);ro.observe($('chart'));
+globalThis.__sim=R;globalThis.__step=step;
 }
 </script>
 </body>
